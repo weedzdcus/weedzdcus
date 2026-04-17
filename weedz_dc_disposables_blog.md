@@ -1,6 +1,6 @@
 # Weedz DC: Premium Disposable Cannabis Products & Delivery in Washington DC
 
-[![Weedz DC Premium Cannabis Delivery Banner](https://i.ibb.co/V01g9jkK/weedzdc-com.jpg)]
+[![Weedz DC Premium Cannabis Delivery Banner](https://i.ibb.co/V01g9jkK/weedzdc-com.jpg)](https://weedzdc.com/)
 
 In today’s competitive cannabis market, [Weedz DC](https://weedzdc.com/) stands out as a trusted destination for premium-quality products and a seamless user experience. With a strong focus on convenience, product quality, and customer satisfaction, the platform continues to meet the expectations of modern cannabis consumers.
 
